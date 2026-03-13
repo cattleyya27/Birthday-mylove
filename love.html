@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>I Love You</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="stars"></div>
+
+    <h1 id="typing"></h1>
+
+    <div class="heart">❤️</div>
+
+    <script>
+      const text = "I Love You, Johan";
+      let i = 0;
+
+      function typingEffect() {
+        if (i < text.length) {
+          document.getElementById("typing").innerHTML += text.charAt(i);
+          i++;
+          setTimeout(typingEffect, 100);
+        }
+      }
+
+      typingEffect();
+    </script>
+  </body>
+</html>
